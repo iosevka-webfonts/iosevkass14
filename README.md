@@ -1,4 +1,4 @@
-# Iosevkass14 WebFont 34.9.1
+# Iosevkass14 WebFont 34.9.2
 
 ## How to use
 
